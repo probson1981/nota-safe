@@ -95,4 +95,10 @@ flowchart LR
 
 ## Capturas de Tela
 
-> *Seção reservada para screenshots após a execução no emulador/dispositivo.*
+| Dashboard Mensal (Donut Canvas) | Scanner de Notas (CameraX + OCR) |
+| :---: | :---: |
+| ![Dashboard](screenshots/Screenshot_20261203_145525.png) | ![Scanner](screenshots/Screenshot_20261203_145653.png) |
+
+| Formulário / Revisão de Despesa | Cofre Biométrico & Configurações |
+| :---: | :---: |
+| ![Formulário](screenshots/Screenshot_20261203_145714.png) | ![Cofre](screenshots/Screenshot_20261203_145851.png) |
