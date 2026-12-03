@@ -1,0 +1,20 @@
+# Gradle & Build
+.gradle/
+build/
+*/build/
+*/*/build/
+
+# Local environment & IDE
+local.properties
+.idea/
+*.iml
+.cxx/
+captures/
+
+# Keystores & Signing
+*.jks
+*.keystore
+
+# OS generated files
+.DS_Store
+Thumbs.db
